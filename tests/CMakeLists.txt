@@ -1,0 +1,3 @@
+add_executable(expression_tests tests.cpp)
+target_link_libraries(expression_tests PRIVATE expression_lib)
+add_test(NAME expression_tests COMMAND expression_tests)
